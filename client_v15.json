@@ -1,0 +1,16 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/spector012/cimd-test@main/client_v15.json",
+  "client_name": "CIMD v15",
+  "redirect_uris": [
+    "https://get.bridgeapi.io@evil.example/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "banking:read"
+}
